@@ -1,5 +1,9 @@
 To be done
 
+### Start new branch
+
+git checkout master
+
 git status
 
 git pull
@@ -8,23 +12,33 @@ git checkout -b tools_static_page
 
 git push -u origin tools_static_page
 
-git branch -a
-
-git stash apply
+# Commit some changes
 
 git add . 
 
-git add --all app/views/static_pages/petro.html.slim 
+git add --all <path/to/deleted/file> 
 
-git commit -m "used technonologies page"
+git commit -m "<commit message>"
 
 git log
 
-git push tools_static_page
-
 git push
 
-git commit -am "tools updated"
+### Easy rebase
+
+git status
+
+git checkout master
+
+git pull
+
+git status
+
+git checkout tools_static_page 
+
+git rebase master -i
+
+git push origin tools_static_page -f
 
 ### Uneasy rebase
 
