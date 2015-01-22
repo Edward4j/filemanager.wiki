@@ -44,7 +44,7 @@ git push origin your_branch_name -f
 
 ### Uneasy rebase
 
-/home/petro/Dropbox/file-manager-4/git_painful_rebase.avi
+https://www.dropbox.com/s/9l68oxxxs85r87w/git_painful_rebase.avi?dl=0
 
 git checkout master
 
