@@ -25,3 +25,31 @@ git push tools_static_page
 git push
 
 git commit -am "tools updated"
+
+### Uneasy rebase
+
+git checkout master
+
+git pull
+
+git checkout master_ed
+ 
+git rebase master -i
+
+git status
+
+git add Gemfile
+
+git rebase --continue
+
+git rebase --continue
+
+git status
+
+git add Gemfile.lock config/database.yml
+
+git rebase --continue
+
+git status
+
+git push origin master_ed -f
