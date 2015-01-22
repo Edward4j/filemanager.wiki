@@ -1,5 +1,17 @@
 To be done
 
+### Commit some changes
+
+git add . 
+
+git add --all <path/to/deleted/file> 
+
+git commit -m "<commit message>"
+
+git log
+
+git push
+
 ### Start new branch
 
 git checkout master
@@ -11,18 +23,6 @@ git pull
 git checkout -b tools_static_page
 
 git push -u origin tools_static_page
-
-# Commit some changes
-
-git add . 
-
-git add --all <path/to/deleted/file> 
-
-git commit -m "<commit message>"
-
-git log
-
-git push
 
 ### Easy rebase
 
